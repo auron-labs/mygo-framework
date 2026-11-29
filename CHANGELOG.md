@@ -1,5 +1,31 @@
 # Changelog
 
+## [2.1.0](https://github.com/auron-labs/mygo-framework/compare/v2.0.0...v2.1.0) (2026-11-29)
+
+
+### Features
+
+* **examples:** mirror native lifecycle integration ([88c60ee](https://github.com/auron-labs/mygo-framework/commit/88c60ee519c02ecab78aaf596115459499ef699e))
+* **generator:** add lifecycle support to native starters ([2a151e0](https://github.com/auron-labs/mygo-framework/commit/2a151e0f67d481a340070f751e22eff6429c4669))
+* **imagecache:** add remote image cache ([bb1010b](https://github.com/auron-labs/mygo-framework/commit/bb1010b49683d390c0e690fdbf0430abb3f8346d))
+* **lifecycle:** add desktop background lifecycle helper ([c6eae52](https://github.com/auron-labs/mygo-framework/commit/c6eae529f67f4ace2a36a136421406124a704bc5))
+* **logging:** make rotating log filename configurable ([65e7a63](https://github.com/auron-labs/mygo-framework/commit/65e7a633c0bdc9c4b41dbbc3af80b6b58b47eac6))
+* **onevra:** add an assistant sidebar to the chat components ([d3e65c7](https://github.com/auron-labs/mygo-framework/commit/d3e65c77696d290f7f73099455d420f140e80e44))
+* **onevra:** add ShellOptions.LeftToggleTrailing to the sidebar shell ([61716b1](https://github.com/auron-labs/mygo-framework/commit/61716b1261e117d81fb0ab3da5d8ebec17d98662))
+* **settings:** add atomic JSON file store ([07a029f](https://github.com/auron-labs/mygo-framework/commit/07a029f5b1d23161971b3da6e8900fc605b5f1b0))
+* use platform log directories and add a success log level ([87e3441](https://github.com/auron-labs/mygo-framework/commit/87e344123aa958a34bb2c4e49e35dd2a9f181c5e))
+
+
+### Bug Fixes
+
+* **datadir:** keep app runtime out of non-phone builds ([9c53148](https://github.com/auron-labs/mygo-framework/commit/9c531482005fbd1a89a6c991f1a8d2084f3cecee))
+* **datadir:** read XDG_STATE_HOME with Unix path rules ([adfe328](https://github.com/auron-labs/mygo-framework/commit/adfe32818fcb68177a7a7eb1558db39d99792792))
+* **errorreport:** flush panic reports before repanicking ([8c556c3](https://github.com/auron-labs/mygo-framework/commit/8c556c367136720351ac273a693ff365c580dd5f))
+* **errorreport:** use v2 linker path everywhere ([e08278c](https://github.com/auron-labs/mygo-framework/commit/e08278cb82278db15cc9b56f74baf13212e1f72b))
+* **imagecache:** make LRU ordering clock independent ([b5748b8](https://github.com/auron-labs/mygo-framework/commit/b5748b85f5bb7bea31d9dedcea02c3e229f392c4))
+* **imagecache:** scale disk pruning and recovery ([e83da91](https://github.com/auron-labs/mygo-framework/commit/e83da91b1161637711bea7419c2ccb97053bf3e0))
+* **settings:** indent nested JSON settings readably ([2cc2aec](https://github.com/auron-labs/mygo-framework/commit/2cc2aec3ade9483c7dc41245a2c35227f5e725af))
+
 ## [2.0.0](https://github.com/auron-labs/mygo-framework/compare/v1.0.1...v2.0.0) (2026-11-19)
 
 
