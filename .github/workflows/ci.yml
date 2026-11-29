@@ -24,6 +24,26 @@ jobs:
         with:
           cache: true
       - run: mise run install
+      - name: Check headless dependency boundaries
+        run: |
+          failed=0
+          for package in ./datadir ./errorreport ./logging ./diagnostics ./jobs; do
+            dependencies="$(go list -deps "$package")" || exit 1
+            forbidden="$(printf '%s\n' "$dependencies" | grep -E '^github\.com/egoist/mygo(/|$)' || true)"
+            if [ -n "$forbidden" ]; then
+              echo "$package links the MyGo application runtime:"
+              echo "$forbidden"
+              failed=1
+            fi
+          done
+          exit "$failed"
+      - name: Compile headless packages for wasm
+        run: GOOS=js GOARCH=wasm CGO_ENABLED=0 go build ./datadir ./errorreport ./logging ./diagnostics ./jobs ./settings ./settings/jsonfile
+      - name: Cross-compile the JSON settings store
+        run: |
+          for target in linux/amd64 darwin/arm64 windows/amd64; do
+            GOOS="${target%/*}" GOARCH="${target#*/}" CGO_ENABLED=0 go build ./settings/jsonfile || exit 1
+          done
       - run: mise run check
       - run: mise run check:generated
       - run: mise run test
