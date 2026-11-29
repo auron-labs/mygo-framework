@@ -28,7 +28,8 @@ jobs:
         run: |
           failed=0
           for package in ./datadir ./errorreport ./logging ./diagnostics ./jobs; do
-            forbidden="$(go list -deps "$package" | grep -E '^github\.com/egoist/mygo(/|$)' || true)"
+            dependencies="$(go list -deps "$package")" || exit 1
+            forbidden="$(printf '%s\n' "$dependencies" | grep -E '^github\.com/egoist/mygo(/|$)' || true)"
             if [ -n "$forbidden" ]; then
               echo "$package links the MyGo application runtime:"
               echo "$forbidden"
