@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.2.0](https://github.com/auron-labs/mygo-framework/compare/v2.1.0...v2.2.0) (2026-12-02)
+
+
+### Features
+
+* **deps:** upgrade MyGo to 0.11.1 ([a85d651](https://github.com/auron-labs/mygo-framework/commit/a85d651e413ee9bb1c41385624b6abd533e0a38e))
+* **generator:** report panics from bound methods ([18fd220](https://github.com/auron-labs/mygo-framework/commit/18fd2204b0e2e1258c0bca831dfe01573a778428))
+* keep MyGo's crash log in the support bundle ([93fa162](https://github.com/auron-labs/mygo-framework/commit/93fa162ad4a9c9d8b2cccd0232d1a2bccc8d17f0))
+
+
+### Bug Fixes
+
+* **generator:** keep page zoom on Windows under MyGo 0.11 ([fa1d8f6](https://github.com/auron-labs/mygo-framework/commit/fa1d8f684678c9d5a5d2e3d7e9e5327b6ef9d9bd))
+* **mygomcp:** name the form role MyGo 0.11 adds ([2939e00](https://github.com/auron-labs/mygo-framework/commit/2939e008f6874b3000e60b5c029915ae490e0211))
+
 ## [2.1.0](https://github.com/auron-labs/mygo-framework/compare/v2.0.0...v2.1.0) (2026-11-29)
 
 
