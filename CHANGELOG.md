@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.0](https://github.com/auron-labs/mygo-framework/compare/v2.2.0...v2.3.0) (2026-12-03)
+
+
+### Features
+
+* **plain:** support summonable panel windows ([5ae4bf9](https://github.com/auron-labs/mygo-framework/commit/5ae4bf9af04029f545f8b1157f2baf036ca60c64))
+
 ## [2.2.0](https://github.com/auron-labs/mygo-framework/compare/v2.1.0...v2.2.0) (2026-12-02)
 
 
