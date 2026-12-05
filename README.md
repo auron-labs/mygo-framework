@@ -1,5 +1,8 @@
 # MyGo application framework
 
+> [!WARNING]
+> This project has been archived in favor of our [MyGO Framework](https://github.com/auron-labs/mygo)
+
 This repository is a framework module and reference application for
 building local-first [MyGo](https://mygo.egoist.dev/) desktop apps in Go. It
 adds a predictable application layout, SQLite and GORM persistence, Goose
